@@ -1,0 +1,1 @@
+print("Welcome to WHO WILL BE AN IDIOT"); print("Q1: How many days are their in week? \nA) 5\nB) 1\nC) 7"); answer = input("How many? "); print("CORRECT" if answer == "C" else "So you live on MARS!"); print("Q2: Do you drink water? \nA) Yes\nB) No"); answer = input("Do you?: "); print("GOOD!" if answer == "A" else "Go back alien");
